@@ -1,6 +1,6 @@
 While, again, this isn't intended for other people to use explicitly, I wanted to add this here.
 
-Inside `config.json` in the bots files, you should see something like this:\
+Inside `config.json` in the bots files, you should see something like this:
 ```
 {
     "admin": 502519988423229460,
