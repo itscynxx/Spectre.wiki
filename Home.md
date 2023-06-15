@@ -17,6 +17,9 @@ This bot isn't exactly designed with the idea that you would use it in your own 
 
 `/help` shows an embed with the 3 commands users can use, gives info about the bot, and links to this page
 
+`/msdownmessageon` allows sending a specific response for when the master server is down
+`/msdownmessageoff` disables the specific response for when the master server is down
+
 `/reload` reloads all cogs in the files. By default, only set to be usable by me.\
 `/sync` syncs all slash commands in the files. By default, only set to be usable by me.\
 `/setstatus` is a command to set the bot status to say `Playing {user input here}`
