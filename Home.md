@@ -26,4 +26,5 @@ This bot isn't exactly designed with the idea that you would use it in your own 
 `/setstatus` is a command to set the bot status to say `Listening to {user input here}`. Only usable by allowed users.
 
 `/enableusercommands` gives the specified user access to using most of Spectre's commands. Only usable by me.\
-`/disableusercommands` removes the specified user's ability to use most of Spectre's commands. Only usable by me.
+`/disableusercommands` removes the specified user's ability to use most of Spectre's commands. Only usable by me.\
+`/permissionlist` lists the users that are allowed to use Spectre's bigger commands. Only usable by allowed users.
