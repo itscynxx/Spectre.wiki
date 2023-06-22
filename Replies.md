@@ -9,4 +9,4 @@ Script compilation errors\
 Flightcore/VTOL/Viper errors\
 General help being moved to a ticket\
 Installing mods\
-And, when enabled by a command, replying to mentions asking why errors are being encountered when the master server is down\
+And, when enabled by a command, replying to mentions asking why errors are being encountered when the master server is down
