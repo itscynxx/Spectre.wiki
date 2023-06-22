@@ -15,7 +15,6 @@ This bot isn't exactly designed with the idea that you would use it in your own 
 
 `/installation` is literally just the bot sending 3 embeds worth of information for `#installation` on the Northstar discord server, there's no reason anyone but me would need this. Only usable by allowed users.
 
-`/autoreplytriggers` shows an ephemeral embed with a list of what triggers auto responses. Only usable by allowed users.\
 `/help` shows an embed with the 3 commands users can use, gives info about the bot, and links to this page
 
 `/msdownmessageon` allows sending a specific response for when the master server is down. Only usable by allowed users.\
