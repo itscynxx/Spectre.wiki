@@ -1,9 +1,9 @@
 ## Dependencies
 
 Spectre uses the following dependencies:\
-`discord.py`, `python-dotenv`, and `gitpython` (gitpython is only required if wanting to use the "auto-update" file)
+`discord.py`, `python-dotenv`, `gitpython` (gitpython is only required if wanting to use the "auto-update" file), `bs4`, and `lxml` (bs4 and lxml are only required if wanting to use the `price` command)
 You can install these at a "controlled" version with Poetry by first installing poetry (`curl -sSL https://install.python-poetry.org | python3 -` in a terminal), using `cd` to get into the `Spectre` directory, then running `poetry install`\
-Or you can install them by using `pip install discord.py python-dotenv gitpython` in a terminal.
+Or you can install them by using `pip install discord.py python-dotenv gitpython bs4 lxml` in a terminal.
 
 If your pr adds a dependency, please add it to the poetry list by using `cd` to get into the `Spectre` directory, then run `poetry add DEPENDENCY_NAME_HERE`.
 
