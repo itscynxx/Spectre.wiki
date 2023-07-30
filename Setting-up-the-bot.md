@@ -1,8 +1,11 @@
 ## Dependencies
 
-As of pr 26, the dependencies list are as follows (the list will show what you need to type to install them, not their actual names)\
-`discord.py`, `python-dotenv`, and `gitpython` (gitpython is only required if wanting to use the "auto-update" file\
-To install these, type `pip install <PACKAGE NAME>` into a terminal. This code probably only works on Linux
+Spectre uses the following dependencies:\
+`discord.py`, `python-dotenv`, and `gitpython` (gitpython is only required if wanting to use the "auto-update" file)
+You can install these at a "controlled" version with Poetry by first installing poetry (`curl -sSL https://install.python-poetry.org | python3 -` in a terminal), using `cd` to get into the `Spectre` directory, then running `poetry install`\
+Or you can install them by using `pip install discord.py python-dotenv gitpython` in a terminal.
+
+If your pr adds a dependency, please add it to the poetry list by using `cd` to get into the `Spectre` directory, then run `poetry add DEPENDENCY_NAME_HERE`.
 
 ## Config file
 
