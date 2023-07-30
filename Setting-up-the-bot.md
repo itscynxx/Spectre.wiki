@@ -29,6 +29,11 @@ To put it simply:
 
 `noreplylist` to `allowedusers` are all paths to store `.json` files containing data that you use when using the bot (such as [allowed channels](https://github.com/CooldudePUGS/Spectre/blob/main/cogs/AllowedChannels.py#L11) and [allowed users](https://github.com/CooldudePUGS/Spectre/blob/main/Spectre.py#L116))
 
-## Updating the bot
+## Updating the bot/testing a branch
 
-As of pr 26, Spectre has a "auto-update" file. This allows you to run `python3 updateSpectre.py` (in the Spectre directory) to move all your data, update Spectre, then replace the new blank data with your own custom data. You can read more on _how_ this is done by looking at the [comment on the pr](https://github.com/CooldudePUGS/Spectre/pull/26#issue-1806470606)
+Spectre comes with a file called `updateSpectre.py`. This file allows you to run `python3 updateSpectre.py`, then choose if you want to 
+1. Update Spectre (clone newest repo, move data files to it)
+2. Test a Spectre branch (mainly for me, but you can just input a Spectre branch url for testing and data files move to it automatically)
+3. Restore Spectre data (to be used in a Spectre branch from the `test` command, moves data from the current branch folder to the original Spectre folder)
+
+Running the file also runs you through these steps
