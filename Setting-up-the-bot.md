@@ -41,27 +41,34 @@ Inside `config.json` in the bots files, you should see something like this:
 {
     "admin": 502519988423229460,
     "prefix": "$",
-    "cooldowntime": 5, 
-    "noreplylist": "data/noreplyusers.json",
-    "neverreplylist": "data/neverreplyusers.json",
-    "allowedchannels": "data/allowedchannels.json",
-    "allowedusers": "data/allowedusers.json"
+    "reportchannel": 1137078947180449822,
+    "playtesterchannel": 936678773150081055,
+    "playtesterrole": 1137080594279432242,
+    "thunderstorechannel": 939573786355859498,
+    "dmlogreports": false,
+    "DataFiles": [
+        {
+            "name": "noreplylist",
+            "path": "data/noreplyusers.json"
+        },
+        ...
+    ]
 }
 ```
-These have been edited to be very simple thanks to H0L0 in order to make changing them easy as well. 
 
 To put it simply:\
 "admin" refers to the user id of the person you want to be able to use the "big" commands\
 "prefix" is the text based fall back prefix instead of the slash command\
-"cooldowntime" is how long of a cooldown the bot should have in between automatically replying (in seconds) 
+The other lines are specific pieces of information for the bot to use and be changed easily by the owner.
 
-`noreplylist` to `allowedusers` are all paths to store `.json` files containing data that you use when using the bot (such as [allowed channels](https://github.com/itscynxx/Spectre/blob/main/cogs/AllowedChannels.py#L11) and [allowed users](https://github.com/itscynxx/Spectre/blob/main/Spectre.py#L116))
+The `DataFiles` array stores information for a "code-name" and path to store json data. This data can be accessed by the bot, and used for commands (such as [allowed channels](https://github.com/itscynxx/Spectre/blob/main/cogs/AllowedChannels.py) and [allowed users](https://github.com/itscynxx/Spectre/blob/main/Spectre.py))
 
 ## Updating the bot/testing a branch
 
-Spectre comes with a file called `updateSpectre.py`. This file allows you to run `python3 updateSpectre.py`, then choose if you want to 
+Spectre comes with a file called `updateSpectre.py`. This file allows you to run `python updateSpectre.py`, then choose if you want to 
 1. Update Spectre (clone newest repo, move data files to it)
 2. Test a Spectre branch (mainly for me, but you can just input a Spectre branch url for testing and data files move to it automatically)
 3. Restore Spectre data (to be used in a Spectre branch from the `test` command, moves data from the current branch folder to the original Spectre folder)
+(Note: As of the final version, this is obsolete and should be changed on a fork)
 
 Running the file also runs you through these steps
