@@ -63,6 +63,30 @@ The other lines are specific pieces of information for the bot to use and be cha
 
 The `DataFiles` array stores information for a "code-name" and path to store json data. This data can be accessed by the bot, and used for commands (such as [allowed channels](https://github.com/itscynxx/Spectre/blob/main/cogs/AllowedChannels.py) and [allowed users](https://github.com/itscynxx/Spectre/blob/main/Spectre.py))
 
+## Using the included JsonHandler
+
+To use the JsonHandler in the final version of Spectre, first import it (this can be done easily in a cog by adding a single import- `import util.JsonHandler`)
+
+Once it's imported, it can be used like so:\
+```
+data = util.JsonHandler.load_json("json_name")
+```
+This will give you the data in (I think :P) a dict format. You can look at examples of how it's used in files such as `AllowedUsers.py`.
+
+Data can also be saved back to these json files. You can do it like so:\
+```
+util.JsonHandler.save_json("json_name", data)
+```
+Note you only need to do this if you edit the data from the json.
+
+### Config entries
+
+You can freely add entries to the `config.json` file. To retrieve them, use:\
+```
+data = util.JsonHandler.load_data("data_name")
+```
+This will return the matching data from the config file (if found)
+
 ## Updating the bot/testing a branch
 
 Spectre comes with a file called `updateSpectre.py`. This file allows you to run `python updateSpectre.py`, then choose if you want to 
