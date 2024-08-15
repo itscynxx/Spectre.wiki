@@ -73,7 +73,7 @@ data = util.JsonHandler.load_json("json_name")
 ```
 This will give you the data in (I think :P) a dict format. You can look at examples of how it's used in files such as `AllowedUsers.py`.
 
-Data can also be saved back to these json files. You can do it like so:\
+Data can also be saved back to these json files. You can do it like so:
 ```
 util.JsonHandler.save_json("json_name", data)
 ```
@@ -81,7 +81,7 @@ Note you only need to do this if you edit the data from the json.
 
 ### Config entries
 
-You can freely add entries to the `config.json` file. To retrieve them, use:\
+You can freely add entries to the `config.json` file. To retrieve them, use:
 ```
 data = util.JsonHandler.load_data("data_name")
 ```
@@ -93,6 +93,7 @@ Spectre comes with a file called `updateSpectre.py`. This file allows you to run
 1. Update Spectre (clone newest repo, move data files to it)
 2. Test a Spectre branch (mainly for me, but you can just input a Spectre branch url for testing and data files move to it automatically)
 3. Restore Spectre data (to be used in a Spectre branch from the `test` command, moves data from the current branch folder to the original Spectre folder)
+
 (Note: As of the final version, this is obsolete and should be changed on a fork)
 
 Running the file also runs you through these steps
