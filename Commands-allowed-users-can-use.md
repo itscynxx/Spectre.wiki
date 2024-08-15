@@ -17,5 +17,8 @@ These commands are only usable by people in the permission list after I added th
 
 `/permissionlist` gives a list of the users that have access to the bot's commands
 
-## Commands for me
+`$pingplaytester` will make the bot ping playtesters by replying to the message the command replied to. Not replying to a message will not work. Does not work as a slash command
+
+## Commands for the bot owner (admin)
 `/toggleusercommands` toggles the `user`'s ability to use the bot's higher level commands
+`/toggleplaytesterping` toggles the `role`'s ability to use the `$pingplaytester` command
